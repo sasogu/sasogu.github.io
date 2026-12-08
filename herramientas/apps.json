@@ -34,7 +34,7 @@
  {
   "id": "edumix",
   "nom": "EduMix",
-  "desc": "Activitats i puzles combinables.",
+  "desc": "Reproductor musical per a mesclar i reproduir els teus àudios.",
   "cat": "aula",
   "url": "https://sasogu.github.io/EduMix/",
   "repo": "https://github.com/sasogu/EduMix"
