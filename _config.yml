@@ -73,3 +73,6 @@ disqus_short_name: 'tottictac' # leave blank if you don't want disqus
 plugins_dir: _plugins #plugin data en valencià
 
 future: false #per a que no publique post programats a futur
+
+exclude:
+  - herramientas

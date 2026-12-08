@@ -1,0 +1,319 @@
+[
+ {
+  "id": "eduwebquest",
+  "nom": "EduWebQuest",
+  "desc": "Crea WebQuests de manera guiada.",
+  "cat": "aula",
+  "url": "https://edutictac.github.io/EduWebQuest/",
+  "repo": "https://github.com/Edutictac/EduWebQuest"
+ },
+ {
+  "id": "edugincana",
+  "nom": "EduGincana",
+  "desc": "Gimcanes i itineraris amb preguntes per a l'aula.",
+  "cat": "aula",
+  "url": "https://edutictac.github.io/EduGincana/",
+  "repo": "https://github.com/Edutictac/EduGincana"
+ },
+ {
+  "id": "edumusic",
+  "nom": "EduMusic",
+  "desc": "Aplicació educativa de música (PWA).",
+  "cat": "aula",
+  "url": "https://edumusic.edutictac.es/",
+  "repo": "https://github.com/Edutictac/EduMusic"
+ },
+ {
+  "id": "edukanban",
+  "nom": "EduKanban",
+  "desc": "Tauler Kanban senzill per a l'aula i els projectes.",
+  "cat": "aula",
+  "url": "https://sasogu.github.io/EduKanban/",
+  "repo": "https://github.com/sasogu/EduKanban"
+ },
+ {
+  "id": "edumix",
+  "nom": "EduMix",
+  "desc": "Activitats i puzles combinables.",
+  "cat": "aula",
+  "url": "https://sasogu.github.io/EduMix/",
+  "repo": "https://github.com/sasogu/EduMix"
+ },
+ {
+  "id": "edusampler",
+  "nom": "EduSampler",
+  "desc": "Mostrejador de sons per a l'aula.",
+  "cat": "aula",
+  "url": "https://edutictac.github.io/EduSampler/",
+  "repo": "https://github.com/Edutictac/EduSampler"
+ },
+ {
+  "id": "edubeatrix",
+  "nom": "EduBeatrix",
+  "desc": "Seqüenciador rítmic per a l'aula.",
+  "cat": "aula",
+  "url": "https://edutictac.github.io/EduBeatrix/",
+  "repo": "https://github.com/Edutictac/EduBeatrix"
+ },
+ {
+  "id": "eduavisos",
+  "nom": "EduAvisos",
+  "desc": "Avisos d'aula i avaluació, sense servidor.",
+  "cat": "aula",
+  "url": "https://edutictac.github.io/EduAvisos/",
+  "repo": "https://github.com/Edutictac/EduAvisos"
+ },
+ {
+  "id": "aulalliure",
+  "nom": "AulaLliure",
+  "desc": "Eines lliures per a l'aula.",
+  "cat": "aula",
+  "url": "https://sasogu.github.io/AulaLliure/",
+  "repo": "https://github.com/sasogu/AulaLliure"
+ },
+ {
+  "id": "trivial",
+  "nom": "Trivial",
+  "desc": "Joc de preguntes i respostes.",
+  "cat": "aula",
+  "url": "https://sasogu.github.io/trivial/",
+  "repo": "https://github.com/sasogu/trivial"
+ },
+ {
+  "id": "conillet-amagat",
+  "nom": "Conillet amagat",
+  "desc": "Puzle de lògica per a web i Android, sense anuncis.",
+  "cat": "aula",
+  "url": "https://sasogu.github.io/conillet-amagat/",
+  "repo": "https://github.com/sasogu/conillet-amagat"
+ },
+ {
+  "id": "karaoke",
+  "nom": "Karaoke",
+  "desc": "Karaoke educatiu.",
+  "cat": "aula",
+  "url": "https://sasogu.github.io/Karaoke/",
+  "repo": "https://github.com/sasogu/Karaoke"
+ },
+ {
+  "id": "edutictac",
+  "nom": "EduTicTac",
+  "desc": "Comunitat i portal de recursos educatius oberts.",
+  "cat": "edutictac",
+  "url": "https://edutictac.es/",
+  "repo": "https://github.com/Edutictac/edutictac.es"
+ },
+ {
+  "id": "educrea",
+  "nom": "EduCrea",
+  "desc": "Eina docent lliure per a crear activitats amb ajuda d'IA.",
+  "cat": "edutictac",
+  "url": "https://educrea.edutictac.es/",
+  "repo": "https://github.com/Edutictac/educrea"
+ },
+ {
+  "id": "eduhoot",
+  "nom": "EduHoot",
+  "desc": "Concursos i preguntes en directe per a l'aula.",
+  "cat": "edutictac",
+  "url": "https://eduhoot.edutictac.es/",
+  "repo": "https://github.com/Edutictac/EduHoot"
+ },
+ {
+  "id": "oyla",
+  "nom": "Oyla",
+  "desc": "Enquestes i qüestionaris en directe.",
+  "cat": "edutictac",
+  "url": "https://oyla.edutictac.es/",
+  "repo": "https://github.com/sasogu/oyla"
+ },
+ {
+  "id": "commons",
+  "nom": "Commons",
+  "desc": "Espai de treball compartit de l'alumnat.",
+  "cat": "edutictac",
+  "url": "https://commons.edutictac.es/",
+  "repo": "https://github.com/Edutictac/edutictac-commons"
+ },
+ {
+  "id": "prompt",
+  "nom": "Prompt",
+  "desc": "Biblioteca de prompts, local i sense compte.",
+  "cat": "edutictac",
+  "url": "https://prompt.edutictac.es/",
+  "repo": "https://github.com/Edutictac/edutictac-prompt"
+ },
+ {
+  "id": "blocs",
+  "nom": "Blocs",
+  "desc": "Programació per blocs per a primària i secundària.",
+  "cat": "edutictac",
+  "url": "https://blocs.edutictac.es/"
+ },
+ {
+  "id": "blocs-junior",
+  "nom": "Blocs Junior",
+  "desc": "Programació visual per a infantil i primers cursos.",
+  "cat": "edutictac",
+  "url": "https://blocs-junior.edutictac.es/",
+  "repo": "https://github.com/Edutictac/edutictac-blocs-junior"
+ },
+ {
+  "id": "rob-tica",
+  "nom": "Robòtica",
+  "desc": "Entorn de robòtica educativa.",
+  "cat": "edutictac",
+  "url": "https://robotics.edutictac.es/",
+  "repo": "https://github.com/Edutictac/edutictac-robotics"
+ },
+ {
+  "id": "llibres",
+  "nom": "Llibres",
+  "desc": "Taller de llibres il·lustrats amb eXeLearning.",
+  "cat": "edutictac",
+  "url": "https://llibres.edutictac.es/",
+  "repo": "https://github.com/Edutictac/edutictac-llibres"
+ },
+ {
+  "id": "rebost",
+  "nom": "Rebost",
+  "desc": "Rebost de recursos lliures: imatges, icones i sons.",
+  "cat": "edutictac",
+  "url": "https://commons.edutictac.es/assets/",
+  "repo": "https://github.com/Edutictac/edutictac-banks"
+ },
+ {
+  "id": "edutictac-play",
+  "nom": "EduTicTac Play",
+  "desc": "Editor i reproductor d’activitats H5P per a l’alumnat.",
+  "cat": "edutictac",
+  "url": "https://edutictac.es/play/",
+  "repo": "https://github.com/Edutictac/edutictac-play"
+ },
+ {
+  "id": "edusetmanari",
+  "nom": "EduSetmanari",
+  "desc": "Setmanari bilingüe per a comunitats docents.",
+  "cat": "edutictac",
+  "url": "https://pages.edutictac.es/Edutictac/edusemanari/",
+  "repo": "https://github.com/Edutictac/edusemanari"
+ },
+ {
+  "id": "breu",
+  "nom": "Breu",
+  "desc": "Escurçador d'enllaços per a l'aula.",
+  "cat": "edutictac",
+  "url": "https://breu.edutictac.es/"
+ },
+ {
+  "id": "jclic-edutictac",
+  "nom": "JClic EduTicTac",
+  "desc": "Biblioteca d'activitats JClic.",
+  "cat": "edutictac",
+  "url": "https://jclic.edutictac.es/",
+  "repo": "https://github.com/Edutictac/JClicEduTicTac"
+ },
+ {
+  "id": "radar-local",
+  "nom": "Radar Local",
+  "desc": "Alertes de radar sense connexió, sense GPS.",
+  "cat": "mobil",
+  "repo": "https://github.com/sasogu/radar-local"
+ },
+ {
+  "id": "edureader",
+  "nom": "EduReader",
+  "desc": "Lector EPUB per a iPad i Android.",
+  "cat": "mobil",
+  "repo": "https://github.com/sasogu/edureader"
+ },
+ {
+  "id": "eduweb",
+  "nom": "EduWeb",
+  "desc": "Les teues webs, juntes (Flutter).",
+  "cat": "mobil",
+  "repo": "https://github.com/sasogu/EduWeb"
+ },
+ {
+  "id": "entrena",
+  "nom": "Entrena",
+  "desc": "Rutines de gimnàs i progrés (Flutter).",
+  "cat": "mobil",
+  "repo": "https://github.com/sasogu/entrena"
+ },
+ {
+  "id": "spliteasy",
+  "nom": "SplitEasy",
+  "desc": "Pantalla dividida a Android, sense permisos.",
+  "cat": "mobil",
+  "repo": "https://github.com/sasogu/SplitEasy"
+ },
+ {
+  "id": "whatsappwrapper",
+  "nom": "WhatsAppWrapper",
+  "desc": "Segon compte de WhatsApp a iOS i iPadOS.",
+  "cat": "mobil",
+  "repo": "https://github.com/sasogu/WhatsAppWrapper"
+ },
+ {
+  "id": "control-de-pagaments",
+  "nom": "Control de pagaments",
+  "desc": "Seguiment de pagaments.",
+  "cat": "eines",
+  "url": "https://sasogu.github.io/control-pagos/",
+  "repo": "https://github.com/sasogu/control-pagos"
+ },
+ {
+  "id": "gestor-de-tasques",
+  "nom": "Gestor de tasques",
+  "desc": "Gestor de tasques personal.",
+  "cat": "eines",
+  "url": "https://sasogu.github.io/task-manager-app/",
+  "repo": "https://github.com/sasogu/task-manager-app"
+ },
+ {
+  "id": "linkhub",
+  "nom": "LinkHub",
+  "desc": "Els teus enllaços, en un lloc.",
+  "cat": "eines",
+  "url": "https://sasogu.github.io/linkhub/",
+  "repo": "https://github.com/sasogu/linkhub"
+ },
+ {
+  "id": "hora",
+  "nom": "Hora",
+  "desc": "Rellotge i temps.",
+  "cat": "eines",
+  "url": "https://sasogu.github.io/hora/",
+  "repo": "https://github.com/sasogu/hora"
+ },
+ {
+  "id": "contactes-diaris",
+  "nom": "Contactes diaris",
+  "desc": "Seguiment de contactes.",
+  "cat": "eines",
+  "url": "https://sasogu.github.io/ContactosDiarios/",
+  "repo": "https://github.com/sasogu/ContactosDiarios"
+ },
+ {
+  "id": "monitor-de-despesa-d-ia",
+  "nom": "Monitor de despesa d'IA",
+  "desc": "Consum d'OpenRouter, Claude Code, Codex…",
+  "cat": "eines",
+  "repo": "https://github.com/sasogu/ai-gasto-monitor"
+ },
+ {
+  "id": "zona-ponent",
+  "nom": "Zona ponent",
+  "desc": "Comandament tàctil per a presentacions Reveal.js.",
+  "cat": "eines",
+  "repo": "https://github.com/sasogu/zona-ponent"
+ },
+ {
+  "id": "connectors-de-snappymail",
+  "nom": "Connectors de SnappyMail",
+  "desc": "Safata unificada i seguiment de correus.",
+  "cat": "eines",
+  "repo": "https://github.com/sasogu/snappymail-plugin-unified-inbox"
+ }
+]

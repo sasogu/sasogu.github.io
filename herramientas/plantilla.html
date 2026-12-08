@@ -1,0 +1,95 @@
+<!doctype html>
+<!-- Generat per herramientas/construir.py: els canvis van a herramientas/plantilla.html i apps.json -->
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TotTicTac · aplicacions de Samuel Soriano</title>
+<meta name="description" content="{{N}} aplicacions i eines educatives lliures desenvolupades per Samuel Soriano.">
+<link rel="canonical" href="https://sasogu.github.io/">
+<link rel="icon" href="/public/favicon.png">
+<link rel="preload" href="recursos/fuentes/lexend-400.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Lexend;font-weight:400;src:url(recursos/fuentes/lexend-400.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Lexend;font-weight:700;src:url(recursos/fuentes/lexend-700.woff2) format('woff2');font-display:swap}
+:root{color-scheme:light;--cel:#8fd0ef;--fons:#eaf4fd;--panell:#a9cdf2;--tinta:#1d2b4a;--suau:#475573;--paper:#fff;--vora:#1d2b4a;--ac:#1d2b4a;--acc-txt:#fff}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--cel:#0a1230;--fons:#131d3d;--panell:#1c2a5c;--tinta:#eef2ff;--suau:#b8c3e4;--paper:#1c2850;--vora:#4a5b92;--ac:#ffd24d;--acc-txt:#0a1230}}
+*{box-sizing:border-box}
+body{margin:0;font:400 1rem/1.45 Lexend,system-ui,sans-serif;color:var(--tinta);background:var(--fons)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+header{background:var(--cel);display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;padding:18px clamp(16px,3vw,44px)}
+header h1{margin:0;font-size:clamp(1.5rem,2.6vw,2.3rem);line-height:1.1;flex:1}
+header h1 span{display:block;font-size:.9rem;font-weight:400;color:var(--suau);margin-top:4px}
+#q{width:min(380px,100%);padding:12px 16px;font:inherit;color:var(--tinta);background:var(--paper);border:2px solid var(--vora);border-radius:14px}
+.cos-pagina{display:grid;grid-template-columns:260px 1fr;min-height:70vh}
+.cos-pagina>*{min-width:0}
+aside{background:var(--panell);padding:22px 14px}
+aside nav{display:flex;flex-direction:column;gap:4px;position:sticky;top:12px}
+aside a{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;text-decoration:none;font-weight:700}
+aside a b{margin-left:auto;font-weight:400;opacity:.75}
+aside a i{width:14px;height:14px;border-radius:50%;border:2px solid var(--vora)}
+aside a:hover{background:#ffffff55}
+aside a.act{background:var(--ac);color:var(--acc-txt)}
+main{padding:24px clamp(16px,3vw,44px)}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.targeta{display:flex;flex-direction:column;background:var(--paper);border:2px solid var(--vora);border-radius:14px;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.targeta:hover{transform:translateY(-3px);box-shadow:0 6px 0 var(--vora)}
+.peu{text-decoration:none;display:block;aspect-ratio:8/5;background:var(--pared);border-bottom:2px solid var(--vora);overflow:hidden}
+.peu img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.inicial{text-decoration:none;display:flex;height:100%;align-items:center;justify-content:center;font-size:4.5rem;font-weight:700;color:#1d2b4a;background:repeating-linear-gradient(45deg,#fff3,#fff3 12px,#fff0 12px,#fff0 24px)}
+.cos{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cos h3{margin:0;font-size:1.15rem;line-height:1.2}
+.cos h3 a{text-decoration:none}
+.cos h3 a:hover{text-decoration:underline}
+.cos p{margin:0;color:var(--suau);font-size:.95rem;flex:1}
+.accions{display:flex;gap:8px;margin-top:8px}
+.btn{padding:6px 14px;border:2px solid var(--vora);border-radius:999px;font-size:.85rem;font-weight:700;text-decoration:none;background:var(--paper)}
+.btn.prim{background:var(--ac);color:var(--acc-txt);border-color:var(--ac)}
+.btn:hover{background:var(--pared)}.btn.prim:hover{filter:brightness(1.15);background:var(--ac)}
+.targeta[hidden]{display:none}
+.buit{display:none;text-align:center;padding:40px;color:var(--suau)}
+footer{background:var(--cel);padding:22px clamp(16px,3vw,44px);display:flex;flex-wrap:wrap;gap:8px 20px;font-size:.95rem}
+footer a{font-weight:700}
+@media(max-width:760px){.cos-pagina{grid-template-columns:1fr}aside{padding:10px}aside nav{position:static;flex-direction:row;overflow-x:auto}aside a{white-space:nowrap}}
+@media(prefers-reduced-motion:reduce){.targeta{transition:none}}
+</style>
+</head>
+<body>
+<header>
+<h1>TotTicTac<span>{{N}} aplicacions i eines lliures de Samuel Soriano</span></h1>
+<input id="q" type="search" placeholder="Busca una aplicació…" aria-label="Busca una aplicació" autocomplete="off">
+</header>
+<div class="cos-pagina">
+<aside><nav aria-label="Categories">
+{{NAV}}
+</nav></aside>
+<main>
+<div class="rejilla" id="rejilla">
+{{CARDS}}
+</div>
+<p class="buit" id="buit">Cap aplicació coincideix amb la cerca.</p>
+</main>
+</div>
+<footer>
+<a href="https://edutictac.es/blog/sasogu/">Blog</a>
+<a href="/blog/">Blog històric</a>
+<a href="https://github.com/sasogu">GitHub</a>
+<a href="https://github.com/Edutictac">EduTicTac a GitHub</a>
+<a href="https://edutictac.es/">edutictac.es</a>
+</footer>
+<script>
+(function(){
+  var cards=[].slice.call(document.querySelectorAll('.targeta')),links=[].slice.call(document.querySelectorAll('aside a')),q=document.getElementById('q'),buit=document.getElementById('buit');
+  function f(){
+    var cat=(location.hash||'#totes').slice(1),t=q.value.trim().toLowerCase(),n=0;
+    if(!links.some(function(l){return l.dataset.f===cat}))cat='totes';
+    links.forEach(function(l){l.classList.toggle('act',l.dataset.f===cat)});
+    cards.forEach(function(c){var ok=(cat==='totes'||c.dataset.cat===cat)&&(!t||c.dataset.q.indexOf(t)>-1);c.hidden=!ok;if(ok)n++});
+    buit.style.display=n?'none':'block';
+  }
+  addEventListener('hashchange',f);q.addEventListener('input',f);f();
+})();
+</script>
+</body>
+</html>
