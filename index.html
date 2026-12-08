@@ -14,8 +14,10 @@ header,main,footer{max-width:1000px;margin:0 auto;padding:1rem}
 h1{margin-bottom:.2rem} header p{margin-top:0;opacity:.8}
 h2{border-bottom:2px solid var(--bd);padding-bottom:.3rem;margin-top:2rem}
 .grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:.8rem}
-.grid a{display:block;height:100%;box-sizing:border-box;padding:.8rem;background:var(--card);border:1px solid var(--bd);border-radius:8px;color:inherit;text-decoration:none}
-.grid a:hover,.grid a:focus{border-color:var(--ac)}
+.grid li{position:relative;background:var(--card);border:1px solid var(--bd);border-radius:8px}
+.grid li:hover,.grid li:focus-within{border-color:var(--ac)}
+.grid a.app{display:block;box-sizing:border-box;padding:.8rem .8rem 2rem;color:inherit;text-decoration:none;height:100%}
+.grid a.repo{position:absolute;right:.8rem;bottom:.5rem;font-size:.8rem;color:var(--ac)}
 .grid strong{display:block;color:var(--ac)} .grid span{font-size:.9rem;opacity:.85}
 footer a{color:var(--ac)}
 </style>
@@ -27,50 +29,50 @@ footer a{color:var(--ac)}
 </header>
 <main>
 <section><h2>Aplicacions educatives (web)</h2><ul class="grid">
-<li><a href="https://edutictac.github.io/EduWebQuest/"><strong>EduWebQuest</strong><span>Crea WebQuests de manera guiada.</span></a></li>
-<li><a href="https://edutictac.github.io/EduGincana/"><strong>EduGincana</strong><span>Gimcanes i itineraris amb preguntes per a l&#x27;aula.</span></a></li>
-<li><a href="https://edumusic.edutictac.es/"><strong>EduMusic</strong><span>Aplicació educativa de música (PWA).</span></a></li>
-<li><a href="https://sasogu.github.io/EduKanban/"><strong>EduKanban</strong><span>Tauler Kanban senzill per a l&#x27;aula i els projectes.</span></a></li>
-<li><a href="https://sasogu.github.io/EduMix/"><strong>EduMix</strong><span>Activitats i puzles combinables.</span></a></li>
-<li><a href="https://edutictac.github.io/EduSampler/"><strong>EduSampler</strong><span>Mostrejador de sons per a l&#x27;aula.</span></a></li>
-<li><a href="https://edutictac.github.io/EduBeatrix/"><strong>EduBeatrix</strong><span>Seqüenciador rítmic per a l&#x27;aula.</span></a></li>
-<li><a href="https://edutictac.github.io/EduAvisos/"><strong>EduAvisos</strong><span>Avisos d&#x27;aula i avaluació, sense servidor.</span></a></li>
-<li><a href="https://sasogu.github.io/AulaLliure/"><strong>AulaLliure</strong><span>Eines lliures per a l&#x27;aula.</span></a></li>
-<li><a href="https://sasogu.github.io/trivial/"><strong>Trivial</strong><span>Joc de preguntes i respostes.</span></a></li>
-<li><a href="https://sasogu.github.io/conillet-amagat/"><strong>Conillet amagat</strong><span>Puzle de lògica per a web i Android, sense anuncis.</span></a></li>
-<li><a href="https://sasogu.github.io/Karaoke/"><strong>Karaoke</strong><span>Karaoke educatiu.</span></a></li>
+<li><a class="app" href="https://edutictac.github.io/EduWebQuest/"><strong>EduWebQuest</strong><span>Crea WebQuests de manera guiada.</span></a><a class="repo" href="https://github.com/Edutictac/EduWebQuest">Codi</a></li>
+<li><a class="app" href="https://edutictac.github.io/EduGincana/"><strong>EduGincana</strong><span>Gimcanes i itineraris amb preguntes per a l&#x27;aula.</span></a><a class="repo" href="https://github.com/Edutictac/EduGincana">Codi</a></li>
+<li><a class="app" href="https://edumusic.edutictac.es/"><strong>EduMusic</strong><span>Aplicació educativa de música (PWA).</span></a><a class="repo" href="https://github.com/Edutictac/EduMusic">Codi</a></li>
+<li><a class="app" href="https://sasogu.github.io/EduKanban/"><strong>EduKanban</strong><span>Tauler Kanban senzill per a l&#x27;aula i els projectes.</span></a><a class="repo" href="https://github.com/sasogu/EduKanban">Codi</a></li>
+<li><a class="app" href="https://sasogu.github.io/EduMix/"><strong>EduMix</strong><span>Activitats i puzles combinables.</span></a><a class="repo" href="https://github.com/sasogu/EduMix">Codi</a></li>
+<li><a class="app" href="https://edutictac.github.io/EduSampler/"><strong>EduSampler</strong><span>Mostrejador de sons per a l&#x27;aula.</span></a><a class="repo" href="https://github.com/Edutictac/EduSampler">Codi</a></li>
+<li><a class="app" href="https://edutictac.github.io/EduBeatrix/"><strong>EduBeatrix</strong><span>Seqüenciador rítmic per a l&#x27;aula.</span></a><a class="repo" href="https://github.com/Edutictac/EduBeatrix">Codi</a></li>
+<li><a class="app" href="https://edutictac.github.io/EduAvisos/"><strong>EduAvisos</strong><span>Avisos d&#x27;aula i avaluació, sense servidor.</span></a><a class="repo" href="https://github.com/Edutictac/EduAvisos">Codi</a></li>
+<li><a class="app" href="https://sasogu.github.io/AulaLliure/"><strong>AulaLliure</strong><span>Eines lliures per a l&#x27;aula.</span></a><a class="repo" href="https://github.com/sasogu/AulaLliure">Codi</a></li>
+<li><a class="app" href="https://sasogu.github.io/trivial/"><strong>Trivial</strong><span>Joc de preguntes i respostes.</span></a><a class="repo" href="https://github.com/sasogu/trivial">Codi</a></li>
+<li><a class="app" href="https://sasogu.github.io/conillet-amagat/"><strong>Conillet amagat</strong><span>Puzle de lògica per a web i Android, sense anuncis.</span></a><a class="repo" href="https://github.com/sasogu/conillet-amagat">Codi</a></li>
+<li><a class="app" href="https://sasogu.github.io/Karaoke/"><strong>Karaoke</strong><span>Karaoke educatiu.</span></a><a class="repo" href="https://github.com/sasogu/Karaoke">Codi</a></li>
 </ul></section>
 <section><h2>Plataforma EduTicTac</h2><ul class="grid">
-<li><a href="https://edutictac.es/"><strong>EduTicTac</strong><span>Comunitat i portal de recursos educatius oberts.</span></a></li>
-<li><a href="https://educrea.edutictac.es/"><strong>EduCrea</strong><span>Eina docent lliure per a crear activitats amb ajuda d&#x27;IA.</span></a></li>
-<li><a href="https://eduhoot.edutictac.es/"><strong>EduHoot</strong><span>Concursos i preguntes en directe per a l&#x27;aula.</span></a></li>
-<li><a href="https://oyla.edutictac.es/"><strong>Oyla</strong><span>Enquestes i qüestionaris en directe.</span></a></li>
-<li><a href="https://commons.edutictac.es/"><strong>Commons</strong><span>Espai de treball compartit de l&#x27;alumnat.</span></a></li>
-<li><a href="https://prompt.edutictac.es/"><strong>Prompt</strong><span>Biblioteca de prompts, local i sense compte.</span></a></li>
+<li><a class="app" href="https://edutictac.es/"><strong>EduTicTac</strong><span>Comunitat i portal de recursos educatius oberts.</span></a><a class="repo" href="https://github.com/Edutictac/edutictac.es">Codi</a></li>
+<li><a class="app" href="https://educrea.edutictac.es/"><strong>EduCrea</strong><span>Eina docent lliure per a crear activitats amb ajuda d&#x27;IA.</span></a><a class="repo" href="https://github.com/Edutictac/educrea">Codi</a></li>
+<li><a class="app" href="https://eduhoot.edutictac.es/"><strong>EduHoot</strong><span>Concursos i preguntes en directe per a l&#x27;aula.</span></a><a class="repo" href="https://github.com/Edutictac/EduHoot">Codi</a></li>
+<li><a class="app" href="https://oyla.edutictac.es/"><strong>Oyla</strong><span>Enquestes i qüestionaris en directe.</span></a><a class="repo" href="https://github.com/sasogu/oyla">Codi</a></li>
+<li><a class="app" href="https://commons.edutictac.es/"><strong>Commons</strong><span>Espai de treball compartit de l&#x27;alumnat.</span></a><a class="repo" href="https://github.com/Edutictac/edutictac-commons">Codi</a></li>
+<li><a class="app" href="https://prompt.edutictac.es/"><strong>Prompt</strong><span>Biblioteca de prompts, local i sense compte.</span></a><a class="repo" href="https://github.com/Edutictac/edutictac-prompt">Codi</a></li>
 <li><a href="https://blocs.edutictac.es/"><strong>Blocs</strong><span>Programació per blocs per a primària i secundària.</span></a></li>
-<li><a href="https://blocs-junior.edutictac.es/"><strong>Blocs Junior</strong><span>Programació visual per a infantil i primers cursos.</span></a></li>
-<li><a href="https://robotics.edutictac.es/"><strong>Robòtica</strong><span>Entorn de robòtica educativa.</span></a></li>
-<li><a href="https://llibres.edutictac.es/"><strong>Llibres</strong><span>Taller de llibres il·lustrats amb eXeLearning.</span></a></li>
-<li><a href="https://commons.edutictac.es/assets/"><strong>Rebost</strong><span>Rebost de recursos lliures: imatges, icones i sons.</span></a></li><li><a href="https://edutictac.es/play/"><strong>EduTicTac Play</strong><span>Editor i reproductor d’activitats H5P per a l’alumnat.</span></a></li><li><a href="https://pages.edutictac.es/Edutictac/edusemanari/"><strong>EduSetmanari</strong><span>Setmanari bilingüe per a comunitats docents.</span></a></li><li><a href="https://breu.edutictac.es/"><strong>Breu</strong><span>Escurçador d&#x27;enllaços per a l&#x27;aula.</span></a></li>
-<li><a href="https://jclic.edutictac.es/"><strong>JClic EduTicTac</strong><span>Biblioteca d&#x27;activitats JClic.</span></a></li>
+<li><a class="app" href="https://blocs-junior.edutictac.es/"><strong>Blocs Junior</strong><span>Programació visual per a infantil i primers cursos.</span></a><a class="repo" href="https://github.com/Edutictac/edutictac-blocs-junior">Codi</a></li>
+<li><a class="app" href="https://robotics.edutictac.es/"><strong>Robòtica</strong><span>Entorn de robòtica educativa.</span></a><a class="repo" href="https://github.com/Edutictac/edutictac-robotics">Codi</a></li>
+<li><a class="app" href="https://llibres.edutictac.es/"><strong>Llibres</strong><span>Taller de llibres il·lustrats amb eXeLearning.</span></a><a class="repo" href="https://github.com/Edutictac/edutictac-llibres">Codi</a></li>
+<li><a class="app" href="https://commons.edutictac.es/assets/"><strong>Rebost</strong><span>Rebost de recursos lliures: imatges, icones i sons.</span></a><a class="repo" href="https://github.com/Edutictac/edutictac-banks">Codi</a></li><li><a class="app" href="https://edutictac.es/play/"><strong>EduTicTac Play</strong><span>Editor i reproductor d’activitats H5P per a l’alumnat.</span></a><a class="repo" href="https://github.com/Edutictac/edutictac-play">Codi</a></li><li><a class="app" href="https://pages.edutictac.es/Edutictac/edusemanari/"><strong>EduSetmanari</strong><span>Setmanari bilingüe per a comunitats docents.</span></a><a class="repo" href="https://github.com/Edutictac/edusemanari">Codi</a></li><li><a href="https://breu.edutictac.es/"><strong>Breu</strong><span>Escurçador d&#x27;enllaços per a l&#x27;aula.</span></a></li>
+<li><a class="app" href="https://jclic.edutictac.es/"><strong>JClic EduTicTac</strong><span>Biblioteca d&#x27;activitats JClic.</span></a><a class="repo" href="https://github.com/Edutictac/JClicEduTicTac">Codi</a></li>
 </ul></section>
 <section><h2>Aplicacions per al mòbil</h2><ul class="grid">
-<li><a href="https://github.com/sasogu/radar-local"><strong>Radar Local</strong><span>Alertes de radar sense connexió, sense GPS.</span></a></li>
-<li><a href="https://github.com/sasogu/edureader"><strong>EduReader</strong><span>Lector EPUB per a iPad i Android.</span></a></li>
-<li><a href="https://github.com/sasogu/EduWeb"><strong>EduWeb</strong><span>Les teues webs, juntes (Flutter).</span></a></li>
-<li><a href="https://github.com/sasogu/entrena"><strong>Entrena</strong><span>Rutines de gimnàs i progrés (Flutter).</span></a></li>
-<li><a href="https://github.com/sasogu/SplitEasy"><strong>SplitEasy</strong><span>Pantalla dividida a Android, sense permisos.</span></a></li>
-<li><a href="https://github.com/sasogu/WhatsAppWrapper"><strong>WhatsAppWrapper</strong><span>Segon compte de WhatsApp a iOS i iPadOS.</span></a></li>
+<li><a class="app" href="https://github.com/sasogu/radar-local"><strong>Radar Local</strong><span>Alertes de radar sense connexió, sense GPS.</span></a></li>
+<li><a class="app" href="https://github.com/sasogu/edureader"><strong>EduReader</strong><span>Lector EPUB per a iPad i Android.</span></a></li>
+<li><a class="app" href="https://github.com/sasogu/EduWeb"><strong>EduWeb</strong><span>Les teues webs, juntes (Flutter).</span></a></li>
+<li><a class="app" href="https://github.com/sasogu/entrena"><strong>Entrena</strong><span>Rutines de gimnàs i progrés (Flutter).</span></a></li>
+<li><a class="app" href="https://github.com/sasogu/SplitEasy"><strong>SplitEasy</strong><span>Pantalla dividida a Android, sense permisos.</span></a></li>
+<li><a class="app" href="https://github.com/sasogu/WhatsAppWrapper"><strong>WhatsAppWrapper</strong><span>Segon compte de WhatsApp a iOS i iPadOS.</span></a></li>
 </ul></section>
 <section><h2>Eines i utilitats</h2><ul class="grid">
-<li><a href="https://sasogu.github.io/control-pagos/"><strong>Control de pagaments</strong><span>Seguiment de pagaments.</span></a></li>
-<li><a href="https://sasogu.github.io/task-manager-app/"><strong>Gestor de tasques</strong><span>Gestor de tasques personal.</span></a></li>
-<li><a href="https://sasogu.github.io/linkhub/"><strong>LinkHub</strong><span>Els teus enllaços, en un lloc.</span></a></li>
-<li><a href="https://sasogu.github.io/hora/"><strong>Hora</strong><span>Rellotge i temps.</span></a></li>
-<li><a href="https://sasogu.github.io/ContactosDiarios/"><strong>Contactes diaris</strong><span>Seguiment de contactes.</span></a></li>
-<li><a href="https://github.com/sasogu/ai-gasto-monitor"><strong>Monitor de despesa d&#x27;IA</strong><span>Consum d&#x27;OpenRouter, Claude Code, Codex…</span></a></li>
-<li><a href="https://github.com/sasogu/zona-ponent"><strong>Zona ponent</strong><span>Comandament tàctil per a presentacions Reveal.js.</span></a></li>
-<li><a href="https://github.com/sasogu/snappymail-plugin-unified-inbox"><strong>Connectors de SnappyMail</strong><span>Safata unificada i seguiment de correus.</span></a></li>
+<li><a class="app" href="https://sasogu.github.io/control-pagos/"><strong>Control de pagaments</strong><span>Seguiment de pagaments.</span></a><a class="repo" href="https://github.com/sasogu/control-pagos">Codi</a></li>
+<li><a class="app" href="https://sasogu.github.io/task-manager-app/"><strong>Gestor de tasques</strong><span>Gestor de tasques personal.</span></a><a class="repo" href="https://github.com/sasogu/task-manager-app">Codi</a></li>
+<li><a class="app" href="https://sasogu.github.io/linkhub/"><strong>LinkHub</strong><span>Els teus enllaços, en un lloc.</span></a><a class="repo" href="https://github.com/sasogu/linkhub">Codi</a></li>
+<li><a class="app" href="https://sasogu.github.io/hora/"><strong>Hora</strong><span>Rellotge i temps.</span></a><a class="repo" href="https://github.com/sasogu/hora">Codi</a></li>
+<li><a class="app" href="https://sasogu.github.io/ContactosDiarios/"><strong>Contactes diaris</strong><span>Seguiment de contactes.</span></a><a class="repo" href="https://github.com/sasogu/ContactosDiarios">Codi</a></li>
+<li><a class="app" href="https://github.com/sasogu/ai-gasto-monitor"><strong>Monitor de despesa d&#x27;IA</strong><span>Consum d&#x27;OpenRouter, Claude Code, Codex…</span></a></li>
+<li><a class="app" href="https://github.com/sasogu/zona-ponent"><strong>Zona ponent</strong><span>Comandament tàctil per a presentacions Reveal.js.</span></a></li>
+<li><a class="app" href="https://github.com/sasogu/snappymail-plugin-unified-inbox"><strong>Connectors de SnappyMail</strong><span>Safata unificada i seguiment de correus.</span></a></li>
 </ul></section>
 </main>
 <footer>
