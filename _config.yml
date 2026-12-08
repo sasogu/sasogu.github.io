@@ -17,7 +17,7 @@ sass:
   style: compressed
   sass_dir: _scss
 paginate: 5
-paginate_path: '/page:num'
+paginate_path: '/blog/page:num'
 permalink: pretty
 
 version: 1.0

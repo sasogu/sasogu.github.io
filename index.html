@@ -1,101 +1,80 @@
----
-layout: default
-title: Home
----
-<div class="header-bar">
-  <h1>TotTicTac</h1>
-  <h2>un espai personal per a compartir</h2>
-  <hr>
-  <br/>
-</div>
-
-<div class="app-index">
-  <h1>Aplicacions</h1>
-  <div class="app-buttons">
-    <a class="app-button" href="{{ site.baseurl }}/EduWebQuest/">
-      <i class="fa fa-search" aria-hidden="true"></i> EduWebQuest
-    </a>
-    <a class="app-button" href="{{ site.baseurl }}/EduGincana/">
-      <i class="fa fa-map-o" aria-hidden="true"></i> EduGincana
-    </a>
-    <a class="app-button" href="{{ site.baseurl }}/EduMusic/">
-      <i class="fa fa-music" aria-hidden="true"></i> EduMusic
-    </a>
-    <a class="app-button" href="{{ site.baseurl }}/EduKanban/">
-      <i class="fa fa-columns" aria-hidden="true"></i> EduKanban
-    </a>
-    <a class="app-button" href="{{ site.baseurl }}/EduMix/">
-      <i class="fa fa-puzzle-piece" aria-hidden="true"></i> EduMix
-    </a>
-    <a class="app-button" href="{{ site.baseurl }}/doremix/">
-      <i class="fa fa-headphones" aria-hidden="true"></i> DoReMix
-    </a>
-    <a class="app-button" href="{{ site.baseurl }}/Diario/">
-      <i class="fa fa-book" aria-hidden="true"></i> Diari
-    </a>
-    <a class="app-button" href="{{ site.baseurl }}/ContactosDiarios/">
-      <i class="fa fa-address-book-o" aria-hidden="true"></i> Contactes
-    </a>
-    <a class="app-button" href="{{ site.baseurl }}/trivial/">
-      <i class="fa fa-question-circle" aria-hidden="true"></i> Trivial
-    </a>
-    <a class="app-button" href="{{ site.baseurl }}/alertas/">
-      <i class="fa fa-bell" aria-hidden="true"></i> Alertes
-    </a>
-    <a class="app-button" href="{{ site.baseurl }}/Salud/">
-      <i class="fa fa-heartbeat" aria-hidden="true"></i> Salut
-    </a>
-    <a class="app-button" href="{{ site.baseurl }}/task-manager-app/">
-      <i class="fa fa-tasks" aria-hidden="true"></i> Tasques
-    </a>
-    <a class="app-button" href="{{ site.baseurl }}/control-pagos/">
-      <i class="fa fa-credit-card" aria-hidden="true"></i> Pagaments
-    </a>
-    <a class="app-button" href="{{ site.baseurl }}/hora/">
-      <i class="fa fa-clock-o" aria-hidden="true"></i> Hora
-    </a>
-    <a class="app-button" href="{{ site.baseurl }}/linkhub/">
-      <i class="fa fa-link" aria-hidden="true"></i> LinkHub
-    </a>
-    <a class="app-button" href="{{ site.baseurl }}/Presentaciones/">
-      <i class="fa fa-link" aria-hidden="true"></i> Presentaciones
-    </a>
-  </div>
-</div>
-
-<div class="posts">
-  <h1>Blog</h1>
-  {% for post in paginator.posts %}
-  <div class="post">
-    <h1 class="post-title">
-      <a href="{{ site.baseurl }}{{ post.url }}">
-        {{ post.title }}
-      </a>
-    </h1>
-
-  <!--  <span class="post-date">{{ post.date | date_to_string }}</span> -->
-    {% if post.tags %}
-    {% for tag in post.tags %}
-    <a href="{{ site.baseurl }}{{ site.tag_page }}#{{ tag | slugify }}" class="post-tag">{{ tag }}</a>
-    {% endfor %}
-    {% endif %}
-  </div>
-  {% endfor %}
-</div>
-
-<div class="pagination">
-  {% if paginator.next_page %}
-    <a class="pagination-item older" href="{{ site.baseurl }}/page{{paginator.next_page}}">Anterior</a>
-  {% else %}
-    <span class="pagination-item older">Anterior/span>
-  {% endif %}
-  {% if paginator.previous_page %}
-    {% if paginator.page == 2 %}
-      <a class="pagination-item newer" href="{{ site.baseurl }}/">Més nou</a>
-    {% else %}
-      <a class="pagination-item newer" href="{{ site.baseurl }}/page{{paginator.previous_page}}">Més nou</a>
-    {% endif %}
-  {% else %}
-    <span class="pagination-item newer">Més nou</span>
-  {% endif %}
-</div>
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TotTicTac · aplicacions de Samuel Soriano</title>
+<meta name="description" content="Aparador de les aplicacions que he desenvolupat.">
+<link rel="icon" href="/public/favicon.png">
+<style>
+:root{color-scheme:light dark;--bg:#fafafa;--fg:#222;--card:#fff;--bd:#ddd;--ac:#0b6bcb}
+@media(prefers-color-scheme:dark){:root{--bg:#16181c;--fg:#e8e8e8;--card:#20232a;--bd:#333;--ac:#6cb2ff}}
+body{margin:0;font:1rem/1.5 system-ui,sans-serif;background:var(--bg);color:var(--fg)}
+header,main,footer{max-width:1000px;margin:0 auto;padding:1rem}
+h1{margin-bottom:.2rem} header p{margin-top:0;opacity:.8}
+h2{border-bottom:2px solid var(--bd);padding-bottom:.3rem;margin-top:2rem}
+.grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:.8rem}
+.grid a{display:block;height:100%;box-sizing:border-box;padding:.8rem;background:var(--card);border:1px solid var(--bd);border-radius:8px;color:inherit;text-decoration:none}
+.grid a:hover,.grid a:focus{border-color:var(--ac)}
+.grid strong{display:block;color:var(--ac)} .grid span{font-size:.9rem;opacity:.85}
+footer a{color:var(--ac)}
+</style>
+</head>
+<body>
+<header>
+<h1>TotTicTac</h1>
+<p>Aparador de les aplicacions que he desenvolupat, la majoria lliures i gratuïtes.</p>
+</header>
+<main>
+<section><h2>Aplicacions educatives (web)</h2><ul class="grid">
+<li><a href="https://edutictac.github.io/EduWebQuest/"><strong>EduWebQuest</strong><span>Crea WebQuests de manera guiada.</span></a></li>
+<li><a href="https://edutictac.github.io/EduGincana/"><strong>EduGincana</strong><span>Gimcanes i itineraris amb preguntes per a l&#x27;aula.</span></a></li>
+<li><a href="https://edumusic.edutictac.es/"><strong>EduMusic</strong><span>Aplicació educativa de música (PWA).</span></a></li>
+<li><a href="https://sasogu.github.io/EduKanban/"><strong>EduKanban</strong><span>Tauler Kanban senzill per a l&#x27;aula i els projectes.</span></a></li>
+<li><a href="https://sasogu.github.io/EduMix/"><strong>EduMix</strong><span>Activitats i puzles combinables.</span></a></li>
+<li><a href="https://edutictac.github.io/EduSampler/"><strong>EduSampler</strong><span>Mostrejador de sons per a l&#x27;aula.</span></a></li>
+<li><a href="https://edutictac.github.io/EduBeatrix/"><strong>EduBeatrix</strong><span>Seqüenciador rítmic per a l&#x27;aula.</span></a></li>
+<li><a href="https://edutictac.github.io/EduAvisos/"><strong>EduAvisos</strong><span>Avisos d&#x27;aula i avaluació, sense servidor.</span></a></li>
+<li><a href="https://sasogu.github.io/AulaLliure/"><strong>AulaLliure</strong><span>Eines lliures per a l&#x27;aula.</span></a></li>
+<li><a href="https://sasogu.github.io/trivial/"><strong>Trivial</strong><span>Joc de preguntes i respostes.</span></a></li>
+<li><a href="https://sasogu.github.io/conillet-amagat/"><strong>Conillet amagat</strong><span>Puzle de lògica per a web i Android, sense anuncis.</span></a></li>
+<li><a href="https://sasogu.github.io/Karaoke/"><strong>Karaoke</strong><span>Karaoke educatiu.</span></a></li>
+</ul></section>
+<section><h2>Plataforma EduTicTac</h2><ul class="grid">
+<li><a href="https://edutictac.es/"><strong>EduTicTac</strong><span>Comunitat i portal de recursos educatius oberts.</span></a></li>
+<li><a href="https://educrea.edutictac.es/"><strong>EduCrea</strong><span>Eina docent lliure per a crear activitats amb ajuda d&#x27;IA.</span></a></li>
+<li><a href="https://eduhoot.edutictac.es/"><strong>EduHoot</strong><span>Concursos i preguntes en directe per a l&#x27;aula.</span></a></li>
+<li><a href="https://oyla.edutictac.es/"><strong>Oyla</strong><span>Enquestes i qüestionaris en directe.</span></a></li>
+<li><a href="https://commons.edutictac.es/"><strong>Commons</strong><span>Espai de treball compartit de l&#x27;alumnat.</span></a></li>
+<li><a href="https://prompt.edutictac.es/"><strong>Prompt</strong><span>Biblioteca de prompts, local i sense compte.</span></a></li>
+<li><a href="https://blocs.edutictac.es/"><strong>Blocs</strong><span>Programació per blocs per a primària i secundària.</span></a></li>
+<li><a href="https://blocs-junior.edutictac.es/"><strong>Blocs Junior</strong><span>Programació visual per a infantil i primers cursos.</span></a></li>
+<li><a href="https://robotics.edutictac.es/"><strong>Robòtica</strong><span>Entorn de robòtica educativa.</span></a></li>
+<li><a href="https://llibres.edutictac.es/"><strong>Llibres</strong><span>Taller de llibres il·lustrats amb eXeLearning.</span></a></li>
+<li><a href="https://breu.edutictac.es/"><strong>Breu</strong><span>Escurçador d&#x27;enllaços per a l&#x27;aula.</span></a></li>
+<li><a href="https://jclic.edutictac.es/"><strong>JClic EduTicTac</strong><span>Biblioteca d&#x27;activitats JClic.</span></a></li>
+</ul></section>
+<section><h2>Aplicacions per al mòbil</h2><ul class="grid">
+<li><a href="https://github.com/sasogu/radar-local"><strong>Radar Local</strong><span>Alertes de radar sense connexió, sense GPS.</span></a></li>
+<li><a href="https://github.com/sasogu/edureader"><strong>EduReader</strong><span>Lector EPUB per a iPad i Android.</span></a></li>
+<li><a href="https://github.com/sasogu/EduWeb"><strong>EduWeb</strong><span>Les teues webs, juntes (Flutter).</span></a></li>
+<li><a href="https://github.com/sasogu/entrena"><strong>Entrena</strong><span>Rutines de gimnàs i progrés (Flutter).</span></a></li>
+<li><a href="https://github.com/sasogu/SplitEasy"><strong>SplitEasy</strong><span>Pantalla dividida a Android, sense permisos.</span></a></li>
+<li><a href="https://github.com/sasogu/WhatsAppWrapper"><strong>WhatsAppWrapper</strong><span>Segon compte de WhatsApp a iOS i iPadOS.</span></a></li>
+</ul></section>
+<section><h2>Eines i utilitats</h2><ul class="grid">
+<li><a href="https://sasogu.github.io/control-pagos/"><strong>Control de pagaments</strong><span>Seguiment de pagaments.</span></a></li>
+<li><a href="https://sasogu.github.io/task-manager-app/"><strong>Gestor de tasques</strong><span>Gestor de tasques personal.</span></a></li>
+<li><a href="https://sasogu.github.io/linkhub/"><strong>LinkHub</strong><span>Els teus enllaços, en un lloc.</span></a></li>
+<li><a href="https://sasogu.github.io/hora/"><strong>Hora</strong><span>Rellotge i temps.</span></a></li>
+<li><a href="https://sasogu.github.io/ContactosDiarios/"><strong>Contactes diaris</strong><span>Seguiment de contactes.</span></a></li>
+<li><a href="https://github.com/sasogu/ai-gasto-monitor"><strong>Monitor de despesa d&#x27;IA</strong><span>Consum d&#x27;OpenRouter, Claude Code, Codex…</span></a></li>
+<li><a href="https://github.com/sasogu/zona-ponent"><strong>Zona ponent</strong><span>Comandament tàctil per a presentacions Reveal.js.</span></a></li>
+<li><a href="https://github.com/sasogu/snappymail-plugin-unified-inbox"><strong>Connectors de SnappyMail</strong><span>Safata unificada i seguiment de correus.</span></a></li>
+</ul></section>
+</main>
+<footer>
+<p><a href="/blog/">Blog</a> · <a href="https://github.com/sasogu">GitHub</a> · <a href="https://github.com/Edutictac">EduTicTac a GitHub</a> · <a href="https://edutictac.es/">edutictac.es</a></p>
+</footer>
+</body>
+</html>
