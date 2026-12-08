@@ -26,7 +26,7 @@
  {
   "id": "edukanban",
   "nom": "EduKanban",
-  "desc": "Tauler Kanban senzill per a l'aula i els projectes.",
+  "desc": "Tauler Kanban per a gestionar activitats i projectes.",
   "cat": "aula",
   "url": "https://sasogu.github.io/EduKanban/",
   "repo": "https://github.com/sasogu/EduKanban"
@@ -50,7 +50,7 @@
  {
   "id": "edubeatrix",
   "nom": "EduBeatrix",
-  "desc": "Seqüenciador rítmic per a l'aula.",
+  "desc": "Seqüenciador musical amb BPM i exportació a WAV.",
   "cat": "aula",
   "url": "https://edutictac.github.io/EduBeatrix/",
   "repo": "https://github.com/Edutictac/EduBeatrix"
@@ -58,7 +58,7 @@
  {
   "id": "eduavisos",
   "nom": "EduAvisos",
-  "desc": "Avisos d'aula i avaluació, sense servidor.",
+  "desc": "Semàfor de soroll i modes de treball per a l'aula.",
   "cat": "aula",
   "url": "https://edutictac.github.io/EduAvisos/",
   "repo": "https://github.com/Edutictac/EduAvisos"
@@ -66,7 +66,7 @@
  {
   "id": "aulalliure",
   "nom": "AulaLliure",
-  "desc": "Eines lliures per a l'aula.",
+  "desc": "ISO educativa lleugera, basada en Debian, llesta per a l'aula.",
   "cat": "aula",
   "url": "https://sasogu.github.io/AulaLliure/",
   "repo": "https://github.com/sasogu/AulaLliure"
@@ -74,7 +74,7 @@
  {
   "id": "trivial",
   "nom": "Trivial",
-  "desc": "Joc de preguntes i respostes.",
+  "desc": "Qüestionari sobre budisme: quant en saps?",
   "cat": "aula",
   "url": "https://sasogu.github.io/trivial/",
   "repo": "https://github.com/sasogu/trivial"
@@ -89,8 +89,8 @@
  },
  {
   "id": "karaoke",
-  "nom": "Karaoke",
-  "desc": "Karaoke educatiu.",
+  "nom": "EduKaraoke",
+  "desc": "Karaoke per paràgrafs: carrega un àudio i la lletra, i mostra-la mentre sona.",
   "cat": "aula",
   "url": "https://sasogu.github.io/Karaoke/",
   "repo": "https://github.com/sasogu/Karaoke"
@@ -114,7 +114,7 @@
  {
   "id": "eduhoot",
   "nom": "EduHoot",
-  "desc": "Concursos i preguntes en directe per a l'aula.",
+  "desc": "Qüestionaris en directe, en solitari o com a deures.",
   "cat": "edutictac",
   "url": "https://eduhoot.edutictac.es/",
   "repo": "https://github.com/Edutictac/EduHoot"
@@ -138,7 +138,7 @@
  {
   "id": "prompt",
   "nom": "Prompt",
-  "desc": "Biblioteca de prompts, local i sense compte.",
+  "desc": "Crea millors prompts educatius, sense complicacions.",
   "cat": "edutictac",
   "url": "https://prompt.edutictac.es/",
   "repo": "https://github.com/Edutictac/edutictac-prompt"
@@ -193,7 +193,7 @@
  {
   "id": "edusetmanari",
   "nom": "EduSetmanari",
-  "desc": "Setmanari bilingüe per a comunitats docents.",
+  "desc": "Resum setmanal del que s'ha parlat a les comunitats docents, contrastat amb les fonts.",
   "cat": "edutictac",
   "url": "https://pages.edutictac.es/Edutictac/edusemanari/",
   "repo": "https://github.com/Edutictac/edusemanari"
@@ -258,7 +258,7 @@
  {
   "id": "control-de-pagaments",
   "nom": "Control de pagaments",
-  "desc": "Seguiment de pagaments.",
+  "desc": "Registre de pagaments.",
   "cat": "eines",
   "url": "https://sasogu.github.io/control-pagos/",
   "repo": "https://github.com/sasogu/control-pagos"
@@ -274,7 +274,7 @@
  {
   "id": "linkhub",
   "nom": "LinkHub",
-  "desc": "Els teus enllaços, en un lloc.",
+  "desc": "Gestor d'enllaços.",
   "cat": "eines",
   "url": "https://sasogu.github.io/linkhub/",
   "repo": "https://github.com/sasogu/linkhub"
@@ -282,7 +282,7 @@
  {
   "id": "hora",
   "nom": "Hora",
-  "desc": "Rellotge i temps.",
+  "desc": "Hora mundial: consulta l'hora de diverses zones.",
   "cat": "eines",
   "url": "https://sasogu.github.io/hora/",
   "repo": "https://github.com/sasogu/hora"
@@ -290,7 +290,7 @@
  {
   "id": "contactes-diaris",
   "nom": "Contactes diaris",
-  "desc": "Seguiment de contactes.",
+  "desc": "Diari de contactes i notes privades (PWA sense connexió).",
   "cat": "eines",
   "url": "https://sasogu.github.io/ContactosDiarios/",
   "repo": "https://github.com/sasogu/ContactosDiarios"
@@ -327,7 +327,7 @@
  {
   "id": "edusimon",
   "nom": "EduSimon",
-  "desc": "Joc de memòria Simon, amb colors i sons.",
+  "desc": "Joc de memòria musical: repeteix el patró de notes que marca el docent.",
   "cat": "jocs",
   "url": "https://sasogu.github.io/EduSimon/",
   "repo": "https://github.com/sasogu/EduSimon"
@@ -382,7 +382,7 @@
  {
   "id": "educast",
   "nom": "EduCast",
-  "desc": "Retransmissió de pantalla a l'aula amb WebRTC.",
+  "desc": "Projecció de pantalla de Linux a un navegador amb WebRTC (experimental).",
   "cat": "edutictac",
   "repo": "https://github.com/Edutictac/EduCast"
  }
