@@ -315,5 +315,75 @@
   "desc": "Safata unificada i seguiment de correus.",
   "cat": "eines",
   "repo": "https://github.com/sasogu/snappymail-plugin-unified-inbox"
+ },
+ {
+  "id": "educraft",
+  "nom": "EduCraft",
+  "desc": "Joc de construcció amb cubs en 3D.",
+  "cat": "jocs",
+  "url": "https://educraft.edutictac.es/",
+  "repo": "https://github.com/Edutictac/EduCraft"
+ },
+ {
+  "id": "edusimon",
+  "nom": "EduSimon",
+  "desc": "Joc de memòria Simon, amb colors i sons.",
+  "cat": "jocs",
+  "url": "https://sasogu.github.io/EduSimon/",
+  "repo": "https://github.com/sasogu/EduSimon"
+ },
+ {
+  "id": "edusnake",
+  "nom": "EduSnake",
+  "desc": "La serp clàssica en HTML5.",
+  "cat": "jocs",
+  "url": "https://sasogu.github.io/EduSnake/",
+  "repo": "https://github.com/sasogu/EduSnake"
+ },
+ {
+  "id": "eduzop",
+  "nom": "EduZop",
+  "desc": "Connecta peces de colors iguals.",
+  "cat": "jocs",
+  "url": "https://sasogu.github.io/EduZop/",
+  "repo": "https://github.com/sasogu/EduZop"
+ },
+ {
+  "id": "eduflappybird",
+  "nom": "EduFlappyBird",
+  "desc": "Clon de Flappy Bird en JavaScript.",
+  "cat": "jocs",
+  "url": "https://sasogu.github.io/EduFlappyBird/",
+  "repo": "https://github.com/sasogu/EduFlappyBird"
+ },
+ {
+  "id": "edumelody",
+  "nom": "EduMelody",
+  "desc": "Quadrícula musical de 8×8 per a crear melodies.",
+  "cat": "jocs",
+  "url": "https://sasogu.github.io/EduMelody/",
+  "repo": "https://github.com/sasogu/EduMelody"
+ },
+ {
+  "id": "eduescriptori",
+  "nom": "EduEscriptori",
+  "desc": "Escriptori digital amb eines per a l'aula.",
+  "cat": "aula",
+  "url": "https://sasogu.github.io/EduEscriptori/",
+  "repo": "https://github.com/sasogu/EduEscriptori"
+ },
+ {
+  "id": "bibliojocs",
+  "nom": "Bibliojocs",
+  "desc": "Banc de jocs educatius en línia en castellà i valencià.",
+  "cat": "edutictac",
+  "url": "https://bibliojocs.edutictac.es/"
+ },
+ {
+  "id": "educast",
+  "nom": "EduCast",
+  "desc": "Retransmissió de pantalla a l'aula amb WebRTC.",
+  "cat": "edutictac",
+  "repo": "https://github.com/Edutictac/EduCast"
  }
 ]

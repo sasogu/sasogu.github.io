@@ -5,6 +5,7 @@ import json, html, pathlib
 R = pathlib.Path(__file__).resolve().parent.parent
 apps = json.loads((R/'herramientas/apps.json').read_text(encoding='utf-8'))
 CATS = [("aula","Per a l'aula","#ffd27a","#fff3d4"),
+        ("jocs","Jocs","#f6b7c4","#fde7ec"),
         ("edutictac","Plataforma EduTicTac","#9fdcc0","#e3f6ec"),
         ("mobil","Per al mòbil","#c9bdf0","#efeafc"),
         ("eines","Eines i utilitats","#ff9d7e","#ffe9e1")]
