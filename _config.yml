@@ -3,11 +3,11 @@ title: TotTicTac
 tagline: ' '
 description: 'Un espai personal per comparTIC'
 baseurl: ""
-url: http://sasogu.github.io
+url: https://sasogu.github.io
 logo: '/img/home.png'
 
 # Site configurations
-gems:
+plugins:
   - jekyll-paginate
 markdown: kramdown
 kramdown:
